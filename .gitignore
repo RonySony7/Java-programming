@@ -1,0 +1,8 @@
+*.class
+bin/
+out/
+target/
+node_modules/
+package.json
+package-lock.json
+.vscode/
